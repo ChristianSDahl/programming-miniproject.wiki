@@ -1,0 +1,1 @@
+In the solution a class is made for both the elf and the santa 
