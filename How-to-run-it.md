@@ -1,0 +1,1 @@
+First open the server. Then open the client. It's simple bitch. 
