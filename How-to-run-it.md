@@ -1,1 +1,1 @@
-First open the server. Then open the client. It's simple bitch. 
+First run the server program. Then the client program needs to be run twice, one time for each player. The game does not start up until the second client is connected. The first client that is connected to the server is assigned the role of the santa character, the second client is assigned the role of the elf.
